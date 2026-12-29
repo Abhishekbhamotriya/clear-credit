@@ -1,0 +1,6 @@
+{
+  "applicant_name": "Ravi Kumar",
+  "age": 30,
+  "employment_months": 36,
+  "request": { "amount": 300000, "tenure_months": 24 }
+}

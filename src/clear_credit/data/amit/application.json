@@ -1,0 +1,6 @@
+{
+  "applicant_name": "Amit Sharma",
+  "age": 30,
+  "employment_months": 36,
+  "request": { "amount": 300000, "tenure_months": 24 }
+}
