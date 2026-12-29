@@ -6,6 +6,7 @@ from pathlib import Path
 from google import genai
 
 from clear_credit.config import settings
+from clear_credit.config.model import CLIENT_OPTIONS
 from clear_credit.domain.eligibility_rules import decide
 from clear_credit.schemas.loan_models import LoanApplication
 from clear_credit.tools.document_reader import read_bank_statement, read_salary_slip
@@ -32,7 +33,7 @@ def check_application(applicant_id: str) -> dict:
 
     folder = DATA_DIR / applicant_id
     try:
-        client = genai.Client(api_key=settings.GEMINI_API_KEY)
+        client = genai.Client(api_key=settings.GEMINI_API_KEY, http_options=CLIENT_OPTIONS)
         form = json.loads((folder / "application.json").read_text(encoding="utf-8"))
         application = LoanApplication(
             **form,

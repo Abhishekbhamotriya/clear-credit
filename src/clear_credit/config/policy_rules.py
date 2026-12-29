@@ -10,3 +10,4 @@ ANNUAL_INTEREST_RATE = Decimal("12")
 MAX_EMI_TO_INCOME = Decimal("0.50")
 MAX_SALARY_MULTIPLE = 20
 SALARY_MISMATCH_TOLERANCE = Decimal("0.10")
+REQUIRED_DOCUMENTS = ["salary_slip.pdf", "bank_statement.pdf"]
